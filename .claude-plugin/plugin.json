@@ -1,0 +1,13 @@
+{
+  "name": "sections",
+  "version": "1.0.0",
+  "description": "Build page sections (footers, contact, pricing, features, calls to action) that drop into an existing site without breaking it or being broken by it, and prove it by dropping each one into a deliberately hostile host page with a script.",
+  "author": {
+    "name": "Scrolltide",
+    "url": "https://www.scrolltide.co"
+  },
+  "homepage": "https://github.com/scrolltide/sections-skill",
+  "repository": "https://github.com/scrolltide/sections-skill",
+  "license": "MIT",
+  "keywords": ["sections", "footer", "pricing", "landing page", "css scoping", "react"]
+}

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# The library section is copied byte for byte from the Scrolltide database, CRLF line endings
+# included. Never let git convert it, or it stops matching tools/library.lock.json.
+skills/scrolltide-sections/library/*.md -text
+skills/scrolltide-sections/library/INDEX.md text eol=lf
+*.png binary
+*.jpg binary
+*.zip binary

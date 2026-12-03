@@ -1,0 +1,31 @@
+/* The demo page only: html, body and demo-only classes. Anything else here would read as a global rule. */
+html,
+body {
+  margin: 0;
+  background: #07080a;
+}
+
+.demo-intro {
+  padding: 80px clamp(20px, 5vw, 56px) 64px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Inter, system-ui, sans-serif;
+  color: #f3f5f8;
+}
+
+.demo-intro__eyebrow {
+  margin: 0 0 12px;
+  font: 13px/1 'JetBrains Mono', ui-monospace, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9aa2ad;
+}
+
+.demo-intro__title {
+  margin: 0;
+  max-width: 22ch;
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
